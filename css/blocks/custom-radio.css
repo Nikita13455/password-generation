@@ -1,0 +1,8 @@
+.custom-radio {
+    display: grid;
+    grid-template-columns: 100px 100px;
+}
+
+.custom-radio__main {
+    grid-column: span 2;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="section-main">
+        <form action="#" class="user-form" method="POST">
+            <h2 class="user-form__high">Генерация случайного пароля</h2>
+            <div class="custom-input">
+                <label for="inpu1" class="custom-input__text">Введите количество символов в вашем пароле</label>
+                <input type="text" class="custom-input__field" id="input1">
+            </div>
+            <div class="custom-radio">
+                <span class="custom-radio__main">Включать ли кириллицу</span>
+                <label for="radio1" class="custom-radio__text">Да</label>
+                <input type="radio" class="custom-radio__field" name="user-choice1" value="yes" id="radio1">
+                <label for="radio2" class="custom-radio__text"> Нет</label>
+                <input type="radio" class="custom-radio__field" name="user-choice1" value="no" id="radio2">
+            </div>
+            <div class="custom-radio">
+                <span class="custom-radio__main">Включать ли цифры</span>
+                <label for="radio4" class="custom-radio__text">Да</label>
+                <input type="radio" class="custom-radio__field" name="user-choice2" value="yes" id="radio3">
+                <label for="radio3" class="custom-radio__text"> Нет</label>
+                <input type="radio" class="custom-radio__field" name="user-choice2" value="no" id="radio4">
+            </div>
+            <button class="user-form__button" type="submit">Сгенерировать</button>
+        </form>
+        <span class="section-main__result"></span>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
